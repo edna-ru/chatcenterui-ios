@@ -19,8 +19,8 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
 		.binaryTarget(
 			name: "ChatCenterUI",
-			url: "https://maven-pub.edna.ru/repository/maven-releases/edna/chatcenter/ui/ios/5.14.0.zip",
-			checksum: "7cac76485d34d8394d71a3b3699ecb3301e4e636f9e0d7ea3cead9d218160fcf"
+			url: "https://maven-pub.edna.ru/repository/maven-releases/edna/chatcenter/ui/ios/5.14.1.zip",
+			checksum: "9d69bc1e2e3e7863df9c42bf7f1d0835af0d4e85645803b00cfb9ad3fbff0225"
 		),
     ]
 )
